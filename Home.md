@@ -131,4 +131,4 @@ Relevant implications:
 
 - Aesthetic, as it allows the viewer of my program to understand the concept straight away. It is also appealing to the eyes, allowing the person playing the game to like it visually, enhancing the amount of fun taken to play.
 
-- socially, as 
+- functionality, as the code is very easy to understand and is easily controlled. All the code can eb read from someone from the outside world that doesn't knwo anything about coding
