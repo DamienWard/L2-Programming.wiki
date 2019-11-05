@@ -127,4 +127,8 @@ colorRect
 
  
 
-Evaluation:  
+Relevant implications:
+
+- Aesthetic, as it allows the viewer of my program to understand the concept straight away. It is also appealing to the eyes, allowing the person playing the game to like it visually, enhancing the amount of fun taken to play.
+
+- socially, as 
